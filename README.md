@@ -1,76 +1,48 @@
-# Hi, I'm Jiwon Park 👋
+<h1 align="left">Jiwon Park · 박지원</h1>
 
-**M.S. Researcher in AI Convergence Engineering @ Sungkyunkwan University**  
-**Trustworthy AI · Computer Vision · Multimodal Learning · Graph Mining**
+**AI Researcher** — M.S. in Applied Artificial Intelligence, Sungkyunkwan University (LAMDA Lab, advisor: Prof. Hayoung Oh)
+B.S. in Statistics & IT Engineering (double major), Sookmyung Women's University
 
-I study how AI systems can make **reliable decisions grounded in verifiable evidence**. My work spans medical imaging, anomaly detection, multimodal reasoning, and large-scale data analysis—from designing research questions to implementing models and evaluating their robustness.
+I work on **trustworthy AI that can show its evidence** — when a model should answer, when it should abstain, and whether the evidence it points to actually supports the answer. I like taking a problem all the way from a statistical question to a working system: data pipeline, model, evaluation, and the app someone actually uses.
 
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=JDl1kOsAAAAJ)
+`Selective Prediction` · `Medical Imaging & VLMs` · `Anomaly Detection` · `Multimodal Reasoning` · `Applied NLP / LLM Systems`
 
-## 🔬 Selected Research & Projects
-
-### TAESAN — Evidence-Aware Selective Prediction
-**ACCV 2026 · Accepted**
-
-- Studied why high predictive confidence does not necessarily imply reliable visual evidence in chest X-rays.
-- Developed an evidence-aware selective prediction framework and evaluated evidence mismatch using perturbation-based analyses.
-- **Role:** Led research design, implementation, experiments, analysis, and paper preparation.
-
-### BatterySurAD — Industrial Visual Anomaly Detection
-**PAKDD 2026 · Oral presentation**
-
-- Contributed to a dataset for anomaly detection on reflective pouch-type battery surfaces, including spatial zone annotations.
-- Focus: Industrial computer vision and anomaly detection.
-
-### Clinical OOD & Selective Prediction
-**Ongoing research**
-
-- Studying distribution shift, calibration, and selective prediction using clinical time-series data.
-- Focus: Evaluation design, robustness, and risk-aware decision support.
-
-### Reaction GIF Graph Mining
-**Collaborative research project**
-
-- Analyzed approximately **1.56 million** text–GIF interactions.
-- Investigated semantic communities, graph structure, and the relationship between semantic diversity and reuse.
-- Conducted statistical validation and robustness checks.
-
-## 📚 Selected Publications & Presentations
-
-| Year | Work | Venue / Status |
-| --- | --- | --- |
-| 2026 | **Confidence Is Not Evidence: TAESAN for Evidence-Aware Selective Prediction in Chest X-Rays** | ACCV 2026 · **Accepted** |
-| 2026 | **BatterySurAD: A Dataset for Anomaly Detection on Pouch-Type Reflective Battery Surfaces with Spatial Zone Annotations** | PAKDD 2026 · Oral |
-| 2026 | **AIMER: Affective Intention-guided Multimodal Emotion Reasoner for Visual Emotion Analysis in Social Media** | WWW 2026 · Oral · Co-author |
-| 2026 | **More Modality, Less Reliability? A Negative Result on MLLM-Generated Clinical Knowledge Claims** | KDD 2026 · Poster |
-| 2025 | **MAMBA-PAD: Selective State Space Anomaly Detection with Channel-wise Gating and Stabilized Dual-Objective Training** | ICDM OWAD Track · Poster |
-
-For a complete publication list, see [Google Scholar](https://scholar.google.com/citations?user=JDl1kOsAAAAJ).
-
-## 🛠️ Tech Stack & Research Toolkit
-
-**Programming & data**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Research methods**  
-Computer Vision · Anomaly Detection · Multimodal AI · Graph Mining · Statistical Analysis · Calibration · Selective Prediction
-
-**Additional tools**  
-SPSS · Figma · Excel
-
-## 🏆 Selected Honors
-
-- **1st Place**, AI Challenge for Biodiversity — SK hynix (2022)
-- **Excellence Award**, Shinhan Financial Group Big Data Hackathon, Shinhan Card Track (2022)
-- **Excellence Award**, Digital Power On — Hana Financial Group (2023)
-
-<!-- After the official maritime competition announcement, add the confirmed award name, organizer, and date here. -->
+<a href="https://scholar.google.com/citations?user=JDl1kOsAAAAJ">Google Scholar</a> · <a href="mailto:orilove1@g.skku.edu">orilove1@g.skku.edu</a>
 
 ---
 
-📌 Code, reproducibility materials, and project links will be added as they become available for public release.  
-📚 [Google Scholar](https://scholar.google.com/citations?user=JDl1kOsAAAAJ) · 🔗 LinkedIn is linked in my GitHub profile.
+### 🔬 Research
+
+| | Work | Venue | Code |
+|---|---|---|---|
+| 🩻 | **TAESAN** — Confidence is not evidence: evidence-aware selective prediction for chest X-rays | ACCV 2026 | [repo](https://github.com/jiw3026/TAESAN-Confidence-is-NOT-Evidence-Evidence-Aware-Selective-Prediction-in-Chest-X-Rays) |
+| 🔋 | **BatterySurAD** — anomaly detection dataset for reflective pouch-type battery surfaces with 15-zone annotations | PAKDD 2026 · Oral | [repo](https://github.com/jiw3026/BatterySurAD) |
+| 📈 | **MAMBA-PAD** — selective state-space anomaly detection with channel-wise gating | ICDM 2025 Workshop (OWAD) · Poster | [repo](https://github.com/jiw3026/MAMBA_Paper_code) |
+| 🧪 | **More Modality, Less Reliability?** — a negative result on MLLM-generated clinical knowledge claims | KDD 2026 · Poster | — |
+| 🌊 | **Structure-aware AI for ocean observation** — QC, vertical profile reconstruction, short-term wave forecasting | Korean Society of Oceanography 2026 · Poster | [repo](https://github.com/jiw3026/structure-aware-ocean-observation-ai) |
+| 🎓 | **M.S. Thesis** — When medical vision-language models should not debate | SKKU, 2026 | — |
+
+Co-authored: AIMER (WWW 2026), SPHERE (IEEE ISMAR 2026), DynaMix-T (JKIICE).
+
+### 🛠️ Built things
+
+| Project | What it is | Stack |
+|---|---|---|
+| **AI voice-phishing detection** (team lead) | Call audio → STT → fine-tuned Korean PLMs → real-time alert via web app & Raspberry Pi LED | KoBigBird, DeBERTa, AWS Transcribe, S3 |
+| **Recipe-generation assistant** (Daewoong AI Scholarship) | ~210K-recipe search engine + GPT recipe transformation for an in-house diet service | ElasticSearch, OpenAI API, Streamlit, EC2 |
+| **Free-meal center site selection** ([repo](https://github.com/jiw3026/2023-2_project)) | Clustering + AHP weighting + geocoding to choose where senior meal centers should go in Seoul | Python, Tableau |
+| **Real-time power-pattern modeling** (WISET) | Cached Transformer vs. Emformer on streaming appliance-power data for fire-risk monitoring | PyTorch |
+| **AEYE** (Hanium 2024, [repo](https://github.com/jiw3026/Hanium_2024)) | OCT eye-disease AI diagnosis web service | U-Net, Django, Next.js, AWS |
+| **Mindrium** (national research project, lab) | Platform development for a mental-health self-care service | MongoDB |
+
+### 🎤 Talks & Teaching
+
+- **Speaker**, MongoDB Korea Meetup 2025 — *Using MongoDB in the medical domain*
+- Practice coach: Yonsei AX Coding Camp (RAG, AI Agents with n8n), FastCampus (Claude Code B2B)
+- Python TA, Sookmyung Women's University · Linear algebra mentor, SOLUX
+
+### 🏆 Selected Honors
+
+Minister of Oceans and Fisheries Award (2026) · 1st Place, AI Challenge for Biodiversity — SK hynix (2022) · Excellence Award, Digital Power On — Hana Financial Group (2023) · Excellence Award, Shinhan Big Data Hackathon (2022) · Seoul RISE Scholarship (2025, 2026)
+
+<sub>Python · PyTorch · HuggingFace · scikit-learn · R · SQL / MongoDB · Streamlit · AWS · Tableau</sub>
