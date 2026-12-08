@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:1F5F8B&height=210&section=header&text=Roseanne%20Jiwon%20Park&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Researcher%20%C2%B7%20Medical%20%26%20Multimodal%20AI&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:1F5F8B&height=210&section=header&text=Roseanne%20Jiwon%20Park&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Researcher%20%C2%B7%20Medical%20and%20Multimodal%20AI&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=1F5F8B&center=true&vCenter=true&width=640&lines=Medical+imaging+%E2%86%92+clinical+data+%E2%86%92+multimodal+reasoning;Industrial+anomaly+detection+for+real+production+lines;Knowing+when+a+model+should+answer%2C+and+when+it+shouldn't;From+a+statistical+question+to+a+working+system" alt="Typing SVG" /></a>
@@ -133,8 +133,8 @@ I build AI for places where mistakes are expensive — **hospitals, clinics, and
 </table>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jiw3026&show_icons=true&hide_border=true&title_color=1F5F8B&icon_color=1F5F8B&text_color=333333&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiw3026&layout=compact&hide_border=true&title_color=1F5F8B&hide=html,css"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jiw3026&theme=default"/>
+  <img height="165" src="https://streak-stats.demolab.com/?user=jiw3026&hide_border=true&ring=1F5F8B&fire=1F5F8B&currStreakLabel=1F5F8B"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F5F8B,100:0B2545&height=110&section=footer" width="100%"/>
