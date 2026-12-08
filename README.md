@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://scholar.google.com/citations?user=JDl1kOsAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a>
   <a href="https://linktr.ee/jiw3026"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white"/></a>
-  <a href="mailto:orilove1@g.skku.edu"><img src="https://img.shields.io/badge/Email-0B2545?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:energ.onee@gmail.com"><img src="https://img.shields.io/badge/Email-0B2545?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
@@ -81,7 +81,7 @@ I build AI for places where mistakes are expensive — **hospitals, clinics, and
 ## 🎤 Talks · Community · Teaching
 
 - 🍃 **Speaker**, MongoDB Korea Meetup 2025 — *Using MongoDB in the medical domain*
-- 📚 **OUTTA** (non-profit AI education community) — book publishing team member: wrote the BERT chapter and ported the book's MyGrad code to PyTorch · [OUTTA-AI](https://github.com/OUTTA-AI)
+- 📚 **OUTTA** (non-profit AI education community) — member of [OUTTA-AI](https://github.com/OUTTA-AI)
 - 🧑‍🏫 Practice coach — Yonsei AX Coding Camp (RAG, AI agents with n8n), FastCampus (Claude Code for teams)
 - 🐍 Python TA, Sookmyung Women's University · Linear algebra seminar, SOLUX
 
