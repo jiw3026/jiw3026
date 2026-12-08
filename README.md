@@ -132,9 +132,4 @@ I build AI for places where mistakes are expensive — **hospitals, clinics, and
 </td></tr>
 </table>
 
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jiw3026&theme=default"/>
-  <img height="165" src="https://streak-stats.demolab.com/?user=jiw3026&hide_border=true&ring=1F5F8B&fire=1F5F8B&currStreakLabel=1F5F8B"/>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F5F8B,100:0B2545&height=110&section=footer" width="100%"/>
