@@ -81,7 +81,7 @@ I build AI for places where mistakes are expensive — **hospitals, clinics, and
 ## 🎤 Talks · Community · Teaching
 
 - 🍃 **Speaker**, MongoDB Korea Meetup 2025 — *Using MongoDB in the medical domain*
-- 📚 **OUTTA** (non-profit AI education community) — book publishing team, [OUTTA-AI](https://github.com/OUTTA-AI)
+- 📚 **OUTTA** (non-profit AI education community) — book publishing team member: wrote the BERT chapter and ported the book's MyGrad code to PyTorch · [OUTTA-AI](https://github.com/OUTTA-AI)
 - 🧑‍🏫 Practice coach — Yonsei AX Coding Camp (RAG, AI agents with n8n), FastCampus (Claude Code for teams)
 - 🐍 Python TA, Sookmyung Women's University · Linear algebra seminar, SOLUX
 
